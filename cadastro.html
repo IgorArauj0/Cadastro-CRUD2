@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de Cliente</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Cadastro de Cliente</h2>
+    <form action="server.php" method="POST">
+      <input type="hidden" name="acao" value="cadastrar">
+      <label>Nome:</label>
+      <input type="text" name="nome" required>
+
+      <label>E-mail:</label>
+      <input type="email" name="email" required>
+
+      <label>Senha:</label>
+      <input type="password" name="senha" required>
+
+      <button type="submit">Cadastrar</button>
+    </form>
+    <p>Já possui conta? <a href="index.html">Entrar</a></p>
+  </div>
+</body>
+</html>

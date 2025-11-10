@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Login</h2>
+    <form action="server.php" method="POST">
+      <input type="hidden" name="acao" value="login">
+      <label>E-mail:</label>
+      <input type="email" name="email" required>
+
+      <label>Senha:</label>
+      <input type="password" name="senha" required>
+
+      <button type="submit">Entrar</button>
+    </form>
+    <p>Ainda não tem conta? <a href="cadastro.html">Cadastre-se</a></p>
+  </div>
+</body>
+</html>
